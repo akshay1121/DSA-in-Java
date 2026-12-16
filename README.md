@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/akshay1121/DSA-in-Java/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/akshay1121/DSA-in-Java/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1029-two-city-scheduling](https://github.com/akshay1121/DSA-in-Java/tree/master/1029-two-city-scheduling) |
+| [1035-uncrossed-lines](https://github.com/akshay1121/DSA-in-Java/tree/master/1035-uncrossed-lines) |
 | [1046-last-stone-weight](https://github.com/akshay1121/DSA-in-Java/tree/master/1046-last-stone-weight) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/akshay1121/DSA-in-Java/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1408-string-matching-in-an-array](https://github.com/akshay1121/DSA-in-Java/tree/master/1408-string-matching-in-an-array) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/akshay1121/DSA-in-Java/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/akshay1121/DSA-in-Java/tree/master/0518-coin-change-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshay1121/DSA-in-Java/tree/master/0646-maximum-length-of-pair-chain) |
+| [1035-uncrossed-lines](https://github.com/akshay1121/DSA-in-Java/tree/master/1035-uncrossed-lines) |
 | [1143-longest-common-subsequence](https://github.com/akshay1121/DSA-in-Java/tree/master/1143-longest-common-subsequence) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/akshay1121/DSA-in-Java/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Design
@@ -478,5 +480,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Longest Common Subsequence
 |  |
 | ------- |
+| [1035-uncrossed-lines](https://github.com/akshay1121/DSA-in-Java/tree/master/1035-uncrossed-lines) |
 | [1143-longest-common-subsequence](https://github.com/akshay1121/DSA-in-Java/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
